@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/build.gradle">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/build.gradle" />
+              <option name="originalContent" value="plugins {&#10;    id 'java'&#10;    id 'war'&#10;}&#10;&#10;group 'com.session05'&#10;version '1.0-SNAPSHOT'&#10;&#10;repositories {&#10;    mavenCentral()&#10;}&#10;&#10;ext {&#10;    junitVersion = '5.13.2'&#10;}&#10;&#10;sourceCompatibility = '22'&#10;targetCompatibility = '22'&#10;&#10;tasks.withType(JavaCompile) {&#10;    options.encoding = 'UTF-8'&#10;}&#10;&#10;dependencies {&#10;    compileOnly('jakarta.servlet:jakarta.servlet-api:6.1.0')&#10;&#10;    testImplementation(&quot;org.junit.jupiter:junit-jupiter-api:${junitVersion}&quot;)&#10;    testRuntimeOnly(&quot;org.junit.jupiter:junit-jupiter-engine:${junitVersion}&quot;)&#10;    // Source: https://mvnrepository.com/artifact/org.springframework/spring-webmvc&#10;    implementation(&quot;org.springframework:spring-webmvc:7.0.6&quot;)&#10;    // Source: https://mvnrepository.com/artifact/org.thymeleaf/thymeleaf-spring6&#10;    implementation(&quot;org.thymeleaf:thymeleaf-spring6:3.1.3.RELEASE&quot;)&#10;}&#10;&#10;test {&#10;    useJUnitPlatform()&#10;}" />
+              <option name="updatedContent" value="plugins {&#10;    id 'java'&#10;    id 'war'&#10;}&#10;&#10;group 'com.session05'&#10;version '1.0-SNAPSHOT'&#10;&#10;repositories {&#10;    mavenCentral()&#10;}&#10;&#10;ext {&#10;    junitVersion = '5.13.2'&#10;}&#10;&#10;sourceCompatibility = '22'&#10;targetCompatibility = '22'&#10;&#10;tasks.withType(JavaCompile) {&#10;    options.encoding = 'UTF-8'&#10;}&#10;&#10;tasks.withType(ProcessResources) {&#10;    filteringCharset = 'UTF-8'&#10;}&#10;&#10;dependencies {&#10;    compileOnly('jakarta.servlet:jakarta.servlet-api:6.1.0')&#10;&#10;    testImplementation(&quot;org.junit.jupiter:junit-jupiter-api:${junitVersion}&quot;)&#10;    testRuntimeOnly(&quot;org.junit.jupiter:junit-jupiter-engine:${junitVersion}&quot;)&#10;    // Source: https://mvnrepository.com/artifact/org.springframework/spring-webmvc&#10;    implementation(&quot;org.springframework:spring-webmvc:7.0.6&quot;)&#10;    // Source: https://mvnrepository.com/artifact/org.thymeleaf/thymeleaf-spring6&#10;    implementation(&quot;org.thymeleaf:thymeleaf-spring6:3.1.3.RELEASE&quot;)&#10;}&#10;&#10;test {&#10;    useJUnitPlatform()&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
